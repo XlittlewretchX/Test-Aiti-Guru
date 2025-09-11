@@ -5,9 +5,9 @@ Ext.define('MyApp.view.main.List', {
     extend: 'Ext.grid.Panel',
     xtype: 'mainlist',
 
-    requires: [
-        'MyApp.store.Personnel'
-    ],
+    // requires: [
+    //     'MyApp.store.Personnel'
+    // ],
 
     title: 'Personnel',
 

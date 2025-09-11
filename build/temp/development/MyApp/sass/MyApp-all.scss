@@ -875,12 +875,20 @@ $include-ext-view-view: dynamic(true);;
 $include-ext-window-messagebox: dynamic(true);;
 $include-ext-window-toast: dynamic(true);;
 $include-ext-window-window: dynamic(true);;
-$include-myapp-application: dynamic(true);;
-$include-myapp-store-personnel: dynamic(true);;
 $include-myapp-view-main-list: dynamic(true);;
 $include-myapp-view-main-main: dynamic(true);;
-$include-myapp-view-main-maincontroller: dynamic(true);;
-$include-myapp-view-main-mainmodel: dynamic(true);;
+$include-testapp-application: dynamic(true);;
+$include-testapp-model-product: dynamic(true);;
+$include-testapp-store-products: dynamic(true);;
+$include-testapp-util-validators: dynamic(true);;
+$include-testapp-view-login-login: dynamic(true);;
+$include-testapp-view-login-logincontroller: dynamic(true);;
+$include-testapp-view-main-main: dynamic(true);;
+$include-testapp-view-main-maincontroller: dynamic(true);;
+$include-testapp-view-products-productform: dynamic(true);;
+$include-testapp-view-products-productformcontroller: dynamic(true);;
+$include-testapp-view-products-productstab: dynamic(true);;
+$include-testapp-view-products-productstabcontroller: dynamic(true);;
 $output-paths: ("path": "../../classic/resources", "shared": "../../resources");
 
 /* ======================== ETC ======================== */
